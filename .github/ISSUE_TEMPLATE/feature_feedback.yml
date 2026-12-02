@@ -1,0 +1,17 @@
+name: Feature & UX Feedback
+description: Suggest workflow improvements, WP-CLI commands, or agency features for WP Staging Guard.
+title: "[Feedback]: "
+labels: ["enhancement", "beta-feedback"]
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Agency Workflow / Pain Point
+      description: What staging or go-live problem are you trying to solve, and how would you like Staging Guard to handle it?
+    validations:
+      required: true
+  - type: textarea
+    id: priority
+    attributes:
+      label: Anything else? (Optional)
+      description: Tell us what worked well or felt confusing during your beta test.

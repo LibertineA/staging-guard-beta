@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<ruleset name="WP Staging Guard">
+	<description>WordPress Coding Standards with PSR-4 support for WP Staging Guard.</description>
+
+	<file>./staging-guard.php</file>
+	<file>./uninstall.php</file>
+	<file>./includes</file>
+	<file>./mu-plugins-dropin</file>
+
+	<exclude-pattern>/vendor/*</exclude-pattern>
+	<exclude-pattern>/node_modules/*</exclude-pattern>
+	<exclude-pattern>/build/*</exclude-pattern>
+
+	<arg value="sp"/>
+	<arg name="basepath" value="."/>
+	<arg name="colors"/>
+	<arg name="extensions" value="php"/>
+
+	<rule ref="WordPress">
+		<!-- Allow PSR-4 class file naming convention in includes/ -->
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+		<exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
+	</rule>
+</ruleset>

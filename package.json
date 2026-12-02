@@ -1,0 +1,22 @@
+{
+  "name": "staging-guard",
+  "version": "0.0.1",
+  "description": "Enterprise Staging Guard for Agencies",
+  "main": "index.js",
+  "author": "21stcenturywebsites",
+  "license": "proprietary",
+  "type": "module",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build",
+    "lint:js": "wp-scripts lint-js src/index.js",
+    "zip": "powershell -ExecutionPolicy Bypass -File ./scripts/build-zip.ps1"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^35.0.0"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,39 @@
+name: Missing Firewall / Gateway / SMTP Rule Request
+description: Request a new third-party API, license server, payment gateway, invoicing, or shipping integration rule.
+title: "[Rule Request]: "
+labels: ["rule-request", "beta-feedback"]
+body:
+  - type: input
+    id: plugin_name
+    attributes:
+      label: Plugin or Vendor Name
+      placeholder: e.g. Rank Math Pro / ConvertKit / Klarna / ShipStation
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Integration Category
+      options:
+        - License Server
+        - Payment Gateway (In-Memory Sandbox)
+        - E-Commerce / Invoicing / Shipping API
+        - AI Provider
+        - Webhook / Automation
+        - Transactional Email / SMTP API
+        - Tracking / CRM / Marketing
+    validations:
+      required: true
+  - type: textarea
+    id: endpoints
+    attributes:
+      label: Target Domain(s) / Option Keys
+      description: List the API hostname(s) (and WooCommerce option_name if it is a payment gateway sandbox request).
+      placeholder: api.vendor.com
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Expected Mock Response / Notes (Optional)
+      description: Let us know if the plugin expects a specific JSON/XML payload to avoid errors on staging.

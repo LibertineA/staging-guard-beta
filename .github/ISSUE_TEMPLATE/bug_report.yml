@@ -1,0 +1,52 @@
+name: Bug Report
+description: Report a bug, compatibility issue, or unexpected behavior in WP Staging Guard Beta.
+title: "[Bug]: "
+labels: ["bug", "beta-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for testing WP Staging Guard Beta! Please fill in the environment details below so we can reproduce and fix the issue quickly.
+  - type: input
+    id: versions
+    attributes:
+      label: WordPress, PHP & WooCommerce Versions
+      description: Example - WP 6.7, PHP 8.2 (or 7.4), WooCommerce 9.x (HPOS enabled/disabled)
+      placeholder: WP 6.7 / PHP 8.2 / WooCommerce 9.x
+    validations:
+      required: true
+  - type: input
+    id: hosting
+    attributes:
+      label: Hosting / Local Stack
+      description: Example - LocalWP, WAMP, Laragon, RunCloud, SpinupWP, Apache, Nginx, Bedrock
+      placeholder: Nginx + SpinupWP
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected Module
+      options:
+        - Environment Identity / Kill-Switch
+        - Email Quarantine / SMTP / HTML Preview
+        - API Firewall / WooCommerce Webhooks
+        - Payment Gateway Sandbox
+        - Cron & Action Scheduler Guard
+        - Pre-Flight Scanner
+        - Pre-Launch Checklist
+        - GDPR Privacy Sanitizer
+        - White-Labeling / Agency Hub
+        - WP-CLI / JSON Blueprints
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce & Expected vs. Actual Behavior
+      description: What happened, and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Evidence Log / PHP Error / Console Output (Optional)
+      description: Paste any relevant lines from wp-content/debug.log, browser console, or Evidence Log (strip any sensitive domains/keys if needed).
+      render: text

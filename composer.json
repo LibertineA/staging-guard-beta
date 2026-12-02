@@ -1,0 +1,27 @@
+{
+  "name": "21stcenturywebsites/staging-guard",
+  "description": "Enterprise Staging Environment Guard for WordPress",
+  "version": "0.0.1",
+  "type": "wordpress-plugin",
+  "license": "proprietary",
+  "autoload": {
+    "psr-4": {
+      "StagingGuard\\": "includes/"
+    }
+  },
+  "authors": [
+    {
+      "name": "21stcenturywebsites"
+    }
+  ],
+  "require": {},
+  "require-dev": {
+    "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+    "wp-coding-standards/wpcs": "^3.4"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  }
+}
